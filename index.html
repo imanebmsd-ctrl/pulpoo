@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pulpo — Organise tes voyages autrement</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0b0b0d;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+section {
+  padding: 80px 8%;
+}
+
+h1, h2 {
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+}
+
+p {
+  color: #b5b5b5;
+}
+
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,.65), rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  margin-bottom: 20px;
+}
+
+.hero span {
+  color: #7f5af0;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: #7f5af0;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #141418;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.tag {
+  font-size: 12px;
+  color: #7f5af0;
+  margin-bottom: 6px;
+  display: inline-block;
+}
+
+.map {
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.9)),
+    url("https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1") center/cover;
+  border-radius: 20px;
+  padding: 60px;
+}
+
+.manifesto {
+  background: #101014;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  font-size: 14px;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1><span>Pulpo</span><br>Organise tes voyages autrement</h1>
+    <p>
+      Carte intelligente, activités par thèmes, restaurants filtrés,
+      saisons idéales et expériences insolites réunies en un seul endroit.
+    </p>
+    <a href="#" class="btn">Créer mon itinéraire</a>
+  </div>
+</section>
+
+<!-- CONCEPT -->
+<section>
+  <h2>Un voyage clair, fluide et personnalisé</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+      <div class="card-content">
+        <span class="tag">Repérage</span>
+        <p>Points géolocalisés pour se repérer facilement et visualiser chaque lieu.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+      <div class="card-content">
+        <span class="tag">Thématiques</span>
+        <p>Activités classées par envies : nature, culture, sport, insolite.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1">
+      <div class="card-content">
+        <span class="tag">Restaurants</span>
+        <p>Filtres par budget, ambiance et vue exceptionnelle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section>
+  <div class="map">
+    <h2>Tout commence par la carte</h2>
+    <p>
+      Visualise tes activités, restaurants et expériences sur une carte immersive
+      pour construire un itinéraire logique et fluide.
+    </p>
+  </div>
+</section>
+
+<!-- ACTIVITÉS -->
+<section>
+  <h2>Activités & expériences</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+      <div class="card-content">
+        <span class="tag">Nature</span>
+        <p>Randonnées, paysages spectaculaires, grands espaces.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+      <div class="card-content">
+        <span class="tag">Culture</span>
+        <p>Villes historiques, musées, patrimoine local.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1516569422805-5c6c3a90c7c6">
+      <div class="card-content">
+        <span class="tag">Insolite</span>
+        <p>Sensations fortes, expériences rares et lieux secrets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SAISONS -->
+<section>
+  <h2>Partir au bon moment</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+      <div class="card-content">
+        <p>Conseils sur les meilleurs mois selon chaque destination.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+      <div class="card-content">
+        <p>Optimisation météo, affluence et conditions idéales.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTE -->
+<section class="manifesto">
+  <h2>Notre vision</h2>
+  <p>
+    Voyager doit être simple, inspirant et personnel.
+    Pulpo connecte lieux, envies, temps et expériences
+    pour créer des voyages qui te ressemblent.
+  </p>
+</section>
+
+<footer>
+  Pulpo 🐙 — Voyage intelligent & expériences uniques
+</footer>
+
+</body>
+</html>
